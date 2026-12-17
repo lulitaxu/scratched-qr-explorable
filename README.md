@@ -2,7 +2,7 @@
 
 An explorable explanation for the Hack Club Explorables Challenge: scratch a real QR code, watch a real scanner keep reading it, and play with the backup maths hiding inside.
 
-Live: https://lulitaxu.github.io/scratched-qr-explorable/
+Open `index.html` in a browser, or visit the deployed link from the Hack Club submission.
 
 ## The idea
 
