@@ -41,3 +41,16 @@ error correction, QR backup levels, finder/timing/format patterns) and how
 the page works: generate, scratch on canvas, decode live, compare damage
 against the backup level. No AI-generated images or audio are used anywhere
 in the explorable.
+
+## Credits
+
+- QR generation: [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator)
+  by Kazuhiko Arase, MIT license. Bundled into `index.html`.
+- QR scanning: [jsQR](https://github.com/cozmo/jsQR), Apache License 2.0.
+  Bundled into `index.html`.
+- Fonts: Bricolage Grotesque and IBM Plex Mono via Google Fonts, with
+  system-font fallback.
+
+## License
+
+MIT, see `LICENSE`. The bundled libraries keep their own licenses above.
